@@ -23,7 +23,7 @@
       { art: "sizeCover", text: "The Great Planetary Size Index." },
       {
         art: "sizeCover",
-        text: "Blippi, Terrence, and Biscuit Monster lined up the planets by size. Smallest to biggest."
+        text: "Pip, Terrence, and Biscuit Monster lined up the planets by size. Smallest to biggest."
       },
       {
         type: "predict",

@@ -964,3 +964,9 @@ th {
     padding-bottom: calc(6.6rem + env(safe-area-inset-bottom));
   }
 }
+
+.book.sel {
+  outline: 4px solid #8a7a5c;
+  outline-offset: 6px;
+  border-radius: 10px;
+}

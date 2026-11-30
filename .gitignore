@@ -1,5 +1,8 @@
 key
+openrouter key
+openrouter-key
 .env
 .env.*
 .DS_Store
 .netlify
+dist/

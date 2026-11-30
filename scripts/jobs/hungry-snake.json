@@ -1,0 +1,57 @@
+{
+  "style": "Soft matte clay children's picture book illustration. Handmade polymer clay figures with fingerprint texture, gentle warm daylight, shallow depth of field, cozy garden. No text, no letters, no numbers, no watermark, no signature, no title.",
+  "jobs": [
+    {
+      "file": "snake-cover.jpg",
+      "prompt": "Cover scene: a tiny friendly clay garden snake with a cream belly and moss-green speckled back, round shiny black eyes, a small forked tongue, looking happily at a little pile of clay fruit (one apple, two blueberries, a mushroom). Sitting on a smooth stone in a sunny garden. Warm, cute, not scary. Wide 16:9."
+    },
+    {
+      "file": "snake-egg.jpg",
+      "prompt": "A tiny smooth cream clay egg sitting alone on a warm flat stone in morning garden light. Soft moss around the stone. Quiet, still, peaceful. No snake yet. Wide 16:9."
+    },
+    {
+      "file": "snake-hatch.jpg",
+      "prompt": "A tiny cream clay egg cracked open on a stone. A very small friendly clay garden snake no bigger than a pea is peeking out, cream belly, moss-green speckled back, round black eyes. Cute, not scary. Morning garden. Wide 16:9."
+    },
+    {
+      "file": "snake-apple.jpg",
+      "prompt": "The same tiny friendly clay garden snake beside ONE red clay apple. The snake is taking a small bite. Cream belly, moss-green speckled back. Garden path. Countable: exactly one apple. Wide 16:9."
+    },
+    {
+      "file": "snake-berries.jpg",
+      "prompt": "The same tiny friendly clay garden snake beside TWO plump blue clay blueberries. Cream belly, moss-green speckled back. Exactly two blueberries, clearly countable. Soft garden. Wide 16:9."
+    },
+    {
+      "file": "snake-mushrooms.jpg",
+      "prompt": "The same tiny friendly clay garden snake beside THREE soft tan clay mushrooms with round caps. Cream belly, moss-green speckled back. Exactly three mushrooms, clearly countable. Damp garden soil. Wide 16:9."
+    },
+    {
+      "file": "snake-peas.jpg",
+      "prompt": "The same tiny friendly clay garden snake beside FOUR round green clay peas in a little pod. Cream belly, moss-green speckled back. Exactly four peas, clearly countable. Garden. Wide 16:9."
+    },
+    {
+      "file": "snake-cherries.jpg",
+      "prompt": "The same tiny friendly clay garden snake beside FIVE ripe red clay cherries with tiny stems. Cream belly, moss-green speckled back. Exactly five cherries, clearly countable. Garden. Wide 16:9."
+    },
+    {
+      "file": "snake-feast.jpg",
+      "prompt": "The same tiny friendly clay garden snake in front of an enormous clay feast: one green leaf, one purple plum, one long green bean, and one whole cucumber. The snake looks delighted and very hungry. Cream belly, moss-green speckled back. Picnic on a stone. Wide 16:9."
+    },
+    {
+      "file": "snake-tummy.jpg",
+      "prompt": "The same tiny friendly clay garden snake at night under moonlight, looking round and uncomfortable, holding a slightly swollen clay tummy. Cream belly, moss-green speckled back. Soft sad face, not scary. Quiet garden. Wide 16:9."
+    },
+    {
+      "file": "snake-rest.jpg",
+      "prompt": "The same tiny friendly clay garden snake resting on a cool grey stone, sipping a single drop of dew from a leaf. Cream belly, moss-green speckled back. Peaceful Sunday morning light. Wide 16:9."
+    },
+    {
+      "file": "snake-shed.jpg",
+      "prompt": "The same friendly clay garden snake, now longer and a little bigger, with a thin empty old skin lying beside him like a pale ribbon. Cream belly, moss-green speckled back, looking proud and well. Garden. Wide 16:9."
+    },
+    {
+      "file": "snake-home.jpg",
+      "prompt": "The same longer friendly clay garden snake sliding gently into a snug hole under a mossy log, looking full and glad. Cream belly, moss-green speckled back. Warm late-day garden light. Wide 16:9."
+    }
+  ]
+}

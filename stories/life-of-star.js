@@ -17,7 +17,7 @@
       { art: "starCloud", text: "The Life of a Star." },
       {
         art: "starCloud",
-        text: "Blippi, Terrence, and Biscuit Monster floated in dark space. A cold cloud of gas hung still."
+        text: "Pip, Terrence, and Biscuit Monster floated in dark space. A cold cloud of gas hung still."
       },
       {
         art: "starCloud",
@@ -46,7 +46,7 @@
       },
       {
         art: "starYellow",
-        text: "Push out. Pull in. Perfect balance. Blippi called it a happy star."
+        text: "Push out. Pull in. Perfect balance. Pip called it a happy star."
       },
       {
         type: "question",
@@ -122,7 +122,7 @@
       },
       {
         art: "starCore",
-        text: "Blippi whispered, Five steps. Cloud, baby star, yellow star, red giant, boom."
+        text: "Pip whispered, Five steps. Cloud, baby star, yellow star, red giant, boom."
       }
     ]
   });

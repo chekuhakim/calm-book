@@ -17,7 +17,7 @@
       { art: "earthCut", text: "Slicing Planet Earth." },
       {
         art: "earthCut",
-        text: "Blippi held a clay Earth. Terrence said, Let us slice it. Biscuit Monster licked his lips. Not for eating!"
+        text: "Pip held a clay Earth. Terrence said, Let us slice it. Biscuit Monster licked his lips. Not for eating!"
       },
       {
         art: "earthCrust",

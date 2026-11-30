@@ -18,7 +18,7 @@
       { art: "lavaCrack", text: "How Lava Builds an Island." },
       {
         art: "lavaCrack",
-        text: "Deep under the ocean, Blippi, Terrence, and Biscuit Monster watched the seabed."
+        text: "Deep under the ocean, Pip, Terrence, and Biscuit Monster watched the seabed."
       },
       {
         art: "lavaCrack",
@@ -83,7 +83,7 @@
       },
       {
         art: "lavaLife",
-        text: "Biscuit Monster sniffed a leaf. Blippi said, From a crack in the floor to a home for plants."
+        text: "Biscuit Monster sniffed a leaf. Pip said, From a crack in the floor to a home for plants."
       },
       {
         type: "question",

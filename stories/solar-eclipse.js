@@ -19,11 +19,11 @@
       { art: "eclipseCover", text: "Noah and the Solar Eclipse." },
       {
         art: "eclipseCover",
-        text: "Noah, baby sister Nadine, SpongeBob, Squidward, and Blippi sat on a quiet hill. The Sun was round and bright."
+        text: "Noah, baby sister Nadine, Splash, Ink, and Pip sat on a quiet hill. The Sun was round and bright."
       },
       {
         art: "eclipseGlasses",
-        text: "Blippi held up dark glasses. Never look at the Sun with bare eyes. Special glasses keep us safe.",
+        text: "Pip held up dark glasses. Never look at the Sun with bare eyes. Special glasses keep us safe.",
         word: { eclipse: "when the Moon hides the Sun for a little while" }
       },
       {
@@ -35,11 +35,11 @@
       },
       {
         art: "eclipseBite",
-        text: "The Moon slid in. A little bite of the Sun was gone. SpongeBob whispered, Wow."
+        text: "The Moon slid in. A little bite of the Sun was gone. Splash whispered, Wow."
       },
       {
         art: "eclipseDim",
-        text: "More and more of the Sun was covered. The hill went grey. Squidward said, It is getting dim."
+        text: "More and more of the Sun was covered. The hill went grey. Ink said, It is getting dim."
       },
       {
         type: "question",
@@ -75,11 +75,11 @@
       },
       {
         art: "eclipseGold",
-        text: "A bead of gold popped out. The Sun was coming back. Blippi cheered."
+        text: "A bead of gold popped out. The Sun was coming back. Pip cheered."
       },
       {
         art: "eclipseBack",
-        text: "Light poured over the hill. Birds called. Squidward took off his glasses and blinked."
+        text: "Light poured over the hill. Birds called. Ink took off his glasses and blinked."
       },
       {
         type: "question",

@@ -22,10 +22,13 @@
     tallyFlash: null,
     talliedPage: null,
     autoplay: false,
-    toast: null
+    toast: null,
+    menuIndex: 0
   };
   var autoTimer = 0;
   var toastTimer = 0;
+  var enterTimer = 0;
+  var lastEnterAt = 0;
   var currentUtter = null;
 
   var settings = loadSettings();
@@ -226,9 +229,12 @@
   function narrationClip(text) {
     var book = window.NARRATION;
     if (!book || !text) return null;
-    var clip = book[text];
-    if (!clip || !clip.src) return null;
-    return clip;
+    var tries = [text, text + ".", text.replace(/\.$/, ""), text.trim() + ".", text.trim()];
+    for (var i = 0; i < tries.length; i++) {
+      var clip = book[tries[i]];
+      if (clip && clip.src) return clip;
+    }
+    return null;
   }
 
   function speakWithBrowser(text) {
@@ -616,6 +622,7 @@
       "<div><kbd>A</kbd> show answer &nbsp; <kbd>1</kbd> got it &nbsp; <kbd>2</kbd> needed help</div>" +
       "<div><kbd>[</kbd> <kbd>]</kbd> text size &nbsp; <kbd>D</kbd> dim &nbsp; <kbd>F</kbd> full screen</div>" +
       "<div><kbd>M</kbd> stories &nbsp; <kbd>G</kbd> grown-up panel</div>" +
+      "<div><b>On the TV:</b> OK reads the page &nbsp; double-press OK starts autoplay &nbsp; Play/Pause also autoplay</div>" +
       '<p class="touch-hint">On a phone, swipe sideways to turn the page. The buttons along the bottom go back, ahead, and read aloud.</p>' +
       "</div>"
     );
@@ -664,7 +671,9 @@
     var list = stories()
       .map(function (s, i) {
         return (
-          '<div class="slot"><button class="book" data-open="' +
+          '<div class="slot"><button class="book' +
+          (i === state.menuIndex ? " sel" : "") +
+          '" data-open="' +
           i +
           '" style="--book-tilt:' +
           ((i % 3) - 1) * 0.6 +
@@ -697,6 +706,10 @@
       keyHelpHtml() +
       "</details>" +
       "</div>";
+    var sel = app.querySelector(".book.sel");
+    if (sel && sel.scrollIntoView) {
+      try { sel.scrollIntoView({ block: "nearest", inline: "nearest" }); } catch (e) {}
+    }
   }
 
   function parentAnswer(p) {
@@ -1015,15 +1028,44 @@
     }
 
     if (state.screen === "menu") {
-      if (key === "Enter" || key === " " || key === "ArrowRight") {
-        if (stories()[0]) {
-          prepareStory(stories()[0]);
-          openStory(stories()[0]);
-        }
+      var all = stories();
+      if (!all.length) return;
+      if (key === "ArrowRight" || key === "ArrowDown") {
+        state.menuIndex = (state.menuIndex + 1) % all.length;
+        renderMenu();
+        return;
+      }
+      if (key === "ArrowLeft" || key === "ArrowUp") {
+        state.menuIndex = (state.menuIndex - 1 + all.length) % all.length;
+        renderMenu();
+        return;
+      }
+      if (key === "Enter" || key === " ") {
+        var pick = all[state.menuIndex] || all[0];
+        prepareStory(pick);
+        openStory(pick);
       }
       return;
     }
     if (state.screen === "parent") return;
+
+    if (key === "Enter") {
+      // TV: single OK reads the page aloud; double-press OK starts autoplay.
+      var nowOk = Date.now();
+      if (nowOk - lastEnterAt < 450) {
+        if (enterTimer) { window.clearTimeout(enterTimer); enterTimer = 0; }
+        lastEnterAt = 0;
+        toggleAutoplay();
+        return;
+      }
+      lastEnterAt = nowOk;
+      if (enterTimer) window.clearTimeout(enterTimer);
+      enterTimer = window.setTimeout(function () {
+        enterTimer = 0;
+        toggleReadAloud();
+      }, 420);
+      return;
+    }
 
     if (key === "ArrowRight" || key === " ") {
       nextPage();
